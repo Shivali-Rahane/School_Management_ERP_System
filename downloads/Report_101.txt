@@ -1,0 +1,7 @@
+📄 Report Card for Student ID: 101
+
+Math: 70 (B)
+
+Total Marks: 70
+Average: 70.00
+Overall Grade: B

@@ -1,0 +1,16 @@
+from PyQt5.QtWidgets import QApplication,QWidget,QLineEdit,QPushButton,QLabel
+def greet():
+    name=input_field.text()
+    label.setText(f"Hello,{name}!")
+app=QApplication([])
+window=QWidget()
+window.setWindowTitle("Input Example")
+input_field=QLineEdit(window)
+input_field.move(100,50)
+button=QPushButton("Greet",window)
+button.move(100,110)
+button.clicked.connect(greet)
+label=QLabel(" ",window)
+window.resize(300,200)
+window.show()
+app.exec_()

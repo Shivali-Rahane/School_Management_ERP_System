@@ -1,0 +1,16 @@
+QWidget {
+    background-color: #f0f0f0;
+    font-family: Arial;
+    font-size: 14px;
+}
+
+QPushButton {
+    background-color: #4CAF50;
+    color: white;
+    padding: 8px;
+    border-radius: 5px;
+}
+
+QLabel {
+    color: #333;
+}
